@@ -1,0 +1,127 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #f4f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  max-width: 560px;
+  margin: 48px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 1.6rem;
+}
+
+.add-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.add-row {
+  display: flex;
+  gap: 8px;
+}
+
+.add-row input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #c3ccd5;
+  border-radius: 6px;
+}
+
+.add-row input[aria-invalid='true'] {
+  border-color: #c0392b;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #c3ccd5;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button[type='submit'] {
+  border-color: #1f5f99;
+  background: #1f5f99;
+  color: #fff;
+}
+
+.error {
+  margin: 6px 0 0;
+  color: #c0392b;
+  font-size: 0.9rem;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0 12px;
+}
+
+.filters button[aria-pressed='true'] {
+  border-color: #1f5f99;
+  background: #e6eff8;
+  color: #1f5f99;
+  font-weight: 600;
+}
+
+.task-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eef1f4;
+}
+
+.task-list label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.task-list li.done span {
+  color: #8795a1;
+  text-decoration: line-through;
+}
+
+.delete {
+  color: #c0392b;
+}
+
+.remaining {
+  margin: 16px 0 0;
+  color: #52606d;
+}
